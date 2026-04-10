@@ -1,0 +1,17 @@
+Tratamiento,Replica,Recuento,Unidad,Observaciones
+Testigo,1,1.2e+08,UFC/g,Sin sintomas
+Testigo,2,1.1e+08,UFC/g,Sin sintomas
+Testigo,3,1.3e+08,UFC/g,Sin sintomas
+Testigo,4,1.15e+08,UFC/g,
+Inoculante A,1,5.8e+08,UFC/g,Crecimiento vigoroso
+Inoculante A,2,6.2e+08,UFC/g,Crecimiento vigoroso
+Inoculante A,3,5.5e+08,UFC/g,
+Inoculante A,4,6.0e+08,UFC/g,
+Inoculante B,1,3.4e+08,UFC/g,Crecimiento moderado
+Inoculante B,2,3.8e+08,UFC/g,Crecimiento moderado
+Inoculante B,3,3.1e+08,UFC/g,
+Inoculante B,4,3.6e+08,UFC/g,
+Control Negativo,1,2.0e+06,UFC/g,Minimo crecimiento
+Control Negativo,2,1.8e+06,UFC/g,Minimo crecimiento
+Control Negativo,3,2.3e+06,UFC/g,
+Control Negativo,4,2.1e+06,UFC/g,
